@@ -1,5 +1,7 @@
 # tiny-stack-vm
 
+![Tiny Stack VM](docs/intro.png)
+
 [![tiny-stack-vm-01](https://make.fun/badge/tiny-stack-vm-01.svg)](https://make.fun/bounty/tiny-stack-vm-01?ref=6w8nnt9d)
 [![rank](https://make.fun/badge/tiny-stack-vm-01/champeil/tiny-stack-vm/rank.svg)](https://make.fun/bounty/tiny-stack-vm-01?ref=6w8nnt9d)
 [![reward](https://make.fun/badge/tiny-stack-vm-01/champeil/tiny-stack-vm/reward.svg)](https://make.fun/bounty/tiny-stack-vm-01?ref=6w8nnt9d)
